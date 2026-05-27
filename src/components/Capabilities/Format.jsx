@@ -35,8 +35,9 @@ function Format() {
           <span className="format-eyebrow">Our</span>
           <h2 className="format-title">Format Type</h2>
           <p className="format-copy">
-            Lorem ipsum dolor sit amet consectetur. At ut tellus quis vel in
-            vulputate, dolor sit amet consectetur.
+            Choose from multiple cosmetic pencil formats designed to support
+            different formulations, applications, and brand positioning
+            requirements.
           </p>
         </div>
 

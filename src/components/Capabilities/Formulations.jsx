@@ -148,8 +148,9 @@ function Formulations() {
           <span className="formulations-eyebrow">Our</span>
           <h2 className="formulations-title">Formulations</h2>
           <p className="formulations-copy">
-            Lorem ipsum dolor sit amet consectetur. At ut tellus quis vel in
-            vulputate. dolor sit amet consectetur
+            From nature inspired formulations to performance driven innovations,
+            we develop cosmetic products tailored to your brand vision, market
+            needs, and product claims.
           </p>
         </div>
 

@@ -32,10 +32,7 @@ function Form() {
 
           <div className="contact-form-copy">
             <h3>Contact Information</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur. At ut tellus quis vel in
-              vulputate. dolor sit amet consectetur
-            </p>
+            <p>Let's start with your basic details</p>
           </div>
 
           <form
@@ -135,12 +132,16 @@ function Form() {
               <div className="contact-form-select-wrap">
                 <select name="country" defaultValue="" required>
                   <option value="" disabled>
-                    Select
+                    Select Country
                   </option>
-                  <option value="india">India</option>
-                  <option value="usa">United States</option>
-                  <option value="uk">United Kingdom</option>
-                  <option value="uae">United Arab Emirates</option>
+                  <option value="India">India</option>
+                  <option value="UAE">UAE</option>
+                  <option value="Saudi Arabia">Saudi Arabia</option>
+                  <option value="USA">USA</option>
+                  <option value="UK">UK</option>
+                  <option value="Singapore">Singapore</option>
+                  <option value="Malaysia">Malaysia</option>
+                  <option value="Other">Other</option>
                 </select>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

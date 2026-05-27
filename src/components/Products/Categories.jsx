@@ -9,8 +9,6 @@ import Image6 from "../../assets/Products/Image6.png";
 import Image7 from "../../assets/Products/Image7.png";
 import Image8 from "../../assets/Products/Image8.png";
 
-
-
 const ALL_CATEGORY = "All";
 const categoryPills = [ALL_CATEGORY, "Eyes", "Lips", "Face", "Nails", "Hair"];
 
@@ -105,11 +103,11 @@ function Categories() {
       activeCategory === ALL_CATEGORY
         ? products
         : products.filter((product) => product.category === activeCategory),
-    [activeCategory]
+    [activeCategory],
   );
 
   return (
-    <section className="template product-categories">
+    <section className="template product-categories" id="product-categories">
       <div className="template-heading">
         <h2>
           Our Product
@@ -117,8 +115,8 @@ function Categories() {
           <span> Categories </span> <br />
         </h2>
         <p>
-          Lorem ipsum dolor sit amet consectetur. At ut tellus quis vel in
-          vulputate. dolor sit amet consectetur
+          Versatile eye, lip, and face formats developed for high performance,
+          consistent quality, and seamless brand integration.
         </p>
       </div>
       <div className="product-categories-pills" aria-label="Product categories">

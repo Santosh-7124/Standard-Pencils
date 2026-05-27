@@ -9,7 +9,7 @@ const images = [Image1, Image2, Image3, Image4];
 function Marquee() {
   return (
     <section className="home-marquee">
-      <h2>Trusted by Growing Business Worldwide</h2>
+      <h2>Trusted by Supporting Brands Worldwide</h2>
       <div className="home-marquee-container side-white-blur">
         <div className="home-marquee-wrapper">
           <div className="home-marquee-marquee">

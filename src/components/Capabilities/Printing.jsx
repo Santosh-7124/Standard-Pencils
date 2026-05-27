@@ -35,8 +35,9 @@ function Printing() {
           <span className="printing-eyebrow">Explore Our</span>
           <h2 className="printing-heading">Printing Technique</h2>
           <p className="printing-copy">
-            Lorem ipsum dolor sit amet consectetur. At ut tellus quis vel in
-            vulputate, dolor sit amet consectetur.
+            Our printing and decoration techniques that enhance product appeal,
+            strengthen brand visibility, and create a premium consumer
+            experience.
           </p>
         </div>
 

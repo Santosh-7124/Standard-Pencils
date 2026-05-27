@@ -28,7 +28,13 @@ function CapabilitiesPage() {
       <Format />
       <Formulations />
       <Capabilities />
-      <Gallery />
+      <Gallery
+        cardDesc="Products That Power Beauty Brands"
+        cardLabel="OEM Manufacturing"
+        titleLine1="Our Manufacturing"
+        titleLine2="Capabilities"
+        description="Combining technical expertise, process control, and product innovation to bring high-performing cosmetic products to market."
+      />
       <Manufacturing />
       <Testimony />
       <Questions />

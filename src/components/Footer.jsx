@@ -10,12 +10,16 @@ function Footer() {
           <Link to="/" className="footer-heading-logo">
             <img src={Logo} alt="Standard Pencil Logo" />
           </Link>
-          <p>Behind Every Beauty Brand,<br/>From Idea to Iconic.</p>
+          <p>
+            Behind Every Beauty Brand,
+            <br />
+            From Idea to Iconic.
+          </p>
         </div>
         <nav className="footer-nav">
           <Link to="/about">About</Link>
           <Link to="/capabilities">Capabilities</Link>
-          <Link to="/experience">Experience </Link>
+          <Link to="/product">Products</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/privacy">Privacy</Link>
         </nav>

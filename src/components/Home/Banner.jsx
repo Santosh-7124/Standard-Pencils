@@ -6,7 +6,12 @@ import Image3 from "../../assets/Home/Banner/Image 3.png";
 import Image4 from "../../assets/Home/Banner/Image 4.jpg";
 import Image5 from "../../assets/Home/Banner/Image 5.jpg";
 
-function Banner() {
+function Banner({
+  className = "home-banner",
+  title,
+  description,
+  buttons,
+}) {
   const images = [Image1, Image2, Image3, Image4, Image5];
   const [currentIndex, setCurrentIndex] = useState(0);
   const [animate, setAnimate] = useState(true);
@@ -22,38 +27,50 @@ function Banner() {
     }, 5000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [images.length]);
+
+  const bannerTitle = title || (
+    <h1>
+      OEM <span>Cosmetic Manufacturing</span> with 40+ Years of
+      Expertise in Eye Care & Lip Care
+    </h1>
+  );
+
+  const bannerDescription = description !== undefined ? description : "FDA-approved facility with scalable production, multiple formats, and proven experience with leading cosmetic brands.Delivering manufacturing to your exact specifications.";
+
+  const bannerButtons = buttons !== undefined ? buttons : (
+    <>
+      <Link to="/contact" className="secondary-button">
+        <p>Get your Product Solution</p>
+      </Link>
+      <Link to="/capabilities" className="primary-button">
+        <p>Our Capabilities</p>
+      </Link>
+    </>
+  );
 
   return (
-    <section className="home-banner">
-      <div className="home-banner-container">
-        <div className="home-banner-img">
+    <section className={className}>
+      <div className={`${className}-container`}>
+        <div className={`${className}-img`}>
           <img
             src={images[currentIndex]}
-            alt="Home Banner"
+            alt="Banner"
             className={animate ? "active" : "inactive"}
           />
         </div>
 
-        <div className="home-banner-content">
-          <div className="home-banner-text">
-            <h1>
-              OEM <span>Cosmetic Manufacturing</span> with 40+ Years of
-              Expertise in Eye Care & Lip Care
-            </h1>
-            <p>
-              FDA-approved facility with scalable production, multiple formats, and proven experience with leading cosmetic brands.Delivering manufacturing to your exact specifications.
-            </p>
+        <div className={`${className}-content`}>
+          <div className={`${className}-text`}>
+            {bannerTitle}
+            {bannerDescription && <p>{bannerDescription}</p>}
           </div>
 
-          <div className="home-banner-buttons">
-            <Link to="/contact" className="secondary-button">
-              <p>Get your Product Solution</p>
-            </Link>
-            <Link to="/capabilities" className="primary-button">
-              <p>Our Capabilities</p>
-            </Link>
-          </div>
+          {bannerButtons && (
+            <div className={`${className}-buttons`}>
+              {bannerButtons}
+            </div>
+          )}
         </div>
       </div>
     </section>
