@@ -1274,7 +1274,7 @@ html {
 
 @media (max-width: 560px) {
   .contact-form-section {
-    padding: 0 20px 56px;
+    padding: 56px 20px;
   }
 
   .contact-form-shell {
