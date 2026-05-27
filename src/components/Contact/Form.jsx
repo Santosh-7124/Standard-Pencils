@@ -49,9 +49,6 @@ function Form() {
               autoComplete="off"
             />
 
-            {/* Reply-to configuration */}
-            <input type="hidden" name="_replyto" value="email" />
-
             <label className="contact-form-field">
               <span>
                 Brand Name<b>*</b>
