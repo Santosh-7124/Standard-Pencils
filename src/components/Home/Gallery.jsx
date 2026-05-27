@@ -31,44 +31,61 @@ function Gallery({
   const [maxIndex, setMaxIndex] = useState(0);
   const [maxTranslate, setMaxTranslate] = useState(0);
 
+  const computeOffsets = () => {
+    const slide = slideRef.current;
+    const container = containerRef.current;
+    if (!slide || !container) return;
+
+    const children = Array.from(slide.children);
+    const offsets = [];
+    const widths = [];
+    let current = 0;
+
+    for (let i = 0; i < children.length; i++) {
+      offsets.push(current);
+      widths.push(children[i].offsetWidth);
+      current += children[i].offsetWidth + GAP;
+    }
+
+    const containerWidth = container.offsetWidth;
+    const lastItemEnd = offsets[offsets.length - 1] + widths[widths.length - 1];
+    const SLIDE_PADDING = 160;
+    const newMaxTranslate = Math.max(0, lastItemEnd + SLIDE_PADDING - containerWidth);
+
+    let max = 0;
+    for (let i = offsets.length - 1; i >= 0; i--) {
+      if (offsets[i] <= newMaxTranslate) {
+        max = i;
+        break;
+      }
+    }
+
+    setItemOffsets(offsets);
+    setMaxIndex(max);
+    setMaxTranslate(newMaxTranslate);
+  };
+
   useEffect(() => {
-    const updateOffsets = () => {
-      const slide = slideRef.current;
-      const container = containerRef.current;
-      if (!slide || !container) return;
+    const updateOffsets = () => requestAnimationFrame(computeOffsets);
 
-      const children = Array.from(slide.children);
-      const offsets = [];
-      const widths = [];
-      let current = 0;
+    // Measure after paint and after full page load
+    updateOffsets();
 
-      for (let i = 0; i < children.length; i++) {
-        offsets.push(current);
-        widths.push(children[i].offsetWidth);
-        current += children[i].offsetWidth + GAP;
-      }
-
-      const containerWidth = container.offsetWidth;
-      const lastItemEnd = offsets[offsets.length - 1] + widths[widths.length - 1];
-      const SLIDE_PADDING = 160;
-      const newMaxTranslate = Math.max(0, lastItemEnd + SLIDE_PADDING - containerWidth);
-
-      let max = 0;
-      for (let i = offsets.length - 1; i >= 0; i--) {
-        if (offsets[i] <= newMaxTranslate) {
-          max = i;
-          break;
-        }
-      }
-
-      setItemOffsets(offsets);
-      setMaxIndex(max);
-      setMaxTranslate(newMaxTranslate);
-    };
-
-    requestAnimationFrame(updateOffsets);
+    window.addEventListener("load", updateOffsets);
     window.addEventListener("resize", updateOffsets);
-    return () => window.removeEventListener("resize", updateOffsets);
+
+    // ResizeObserver re-measures when slide children change size (e.g. images load)
+    let ro;
+    if (typeof ResizeObserver !== "undefined" && slideRef.current) {
+      ro = new ResizeObserver(updateOffsets);
+      ro.observe(slideRef.current);
+    }
+
+    return () => {
+      window.removeEventListener("load", updateOffsets);
+      window.removeEventListener("resize", updateOffsets);
+      if (ro) ro.disconnect();
+    };
   }, []);
 
   const translateX = activeIndex >= maxIndex ? maxTranslate : (itemOffsets[activeIndex] || 0);
@@ -109,6 +126,7 @@ function Gallery({
                 src={item.src}
                 alt="Gallery"
                 className="home-gallery-img"
+                onLoad={computeOffsets}
               />
             )
           )}
