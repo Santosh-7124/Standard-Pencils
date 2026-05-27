@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import Image1 from "../../assets/Home/Packaging/Image 1.png";
+import Image1 from "../../assets/Packaging/Image 1.png";
 
 function Packaging() {
   return (

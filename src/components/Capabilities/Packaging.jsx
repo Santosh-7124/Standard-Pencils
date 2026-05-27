@@ -1,9 +1,18 @@
 import React, { useRef, useState } from "react";
-import Image1 from "../../assets/Home/Packaging/Image 1.png";
-import Image2 from "../../assets/Format/Image 2.png";
+import Image1 from "../../assets/Packaging/Image 1.png";
+import Image2 from "../../assets/Packaging/Image2.png";
+import Image3 from "../../assets/Packaging/Image3.png";
+import Image4 from "../../assets/Packaging/Image4.png";
+import Image5 from "../../assets/Packaging/Image5.png";
+import Image6 from "../../assets/Packaging/Image6.png";
+import Image7 from "../../assets/Packaging/Image7.png";
+import Image8 from "../../assets/Packaging/Image8.png";
+import Image9 from "../../assets/Packaging/Image9.png";
+import Image10 from "../../assets/Packaging/Image10.png";
 
-const packagingSlideSets = [
+const packagingSlides = [
   {
+    id: "mono-carton",
     eyebrow: "Mono Carton",
     title: "Paperboard folding carton",
     description:
@@ -22,31 +31,120 @@ const packagingSlideSets = [
     ],
   },
   {
-    eyebrow: "Stick Pack",
-    title: "Twist-up cosmetic stick",
+    id: "window-carton",
+    eyebrow: "Die-cut + PET window",
+    title: "Window carton",
     description:
-      "Portable cylindrical format for solid formulas; supports color matching, label decoration, and cap-led branding.",
+      "Lets consumer see actual component/shade while retaining branding area on board.",
     image: Image2,
-    typicalUse:
-      "Foundation sticks, contour sticks, blush sticks, balm sticks, sunscreen sticks, deodorant sticks",
+    typicalUse: "Pencils (to show shade), liquid lipstick, gloss, mascara, concealer",
     variants: [
-      "Round barrel",
-      "Oval barrel",
-      "Clear cap",
-      "Matte finish",
-      "Color matched shell",
-      "Tamper band",
-      "Label wrap",
+      "Front or Side Window",
+      "Partial or Full Weight Window",
+      "Shaped Die Cuts",
+    ],
+  },
+  {
+    id: "blister-pack-face-seal",
+    eyebrow: "Card + Blister",
+    title: "Blister pack - face seal",
+    description:
+      "Good for mass retail/pharmacy; high pilfer-resistance and hanging display (euro-hole).",
+    image: Image3,
+    typicalUse: "Pencils, nail whitener, budget mascaras/liners, starter kits",
+    variants: [
+      "Single Cavity",
+      "Multi Cavity (pencil + sharpener, pencil + brow gel, liner + stencil)",
+    ],
+  },
+  {
+    id: "clamshell-blister-pack",
+    eyebrow: "Clamshell",
+    title: "Blister pack",
+    description:
+      "Strong product protection; often used where visibility and tamper-evidence are key.",
+    image: Image4,
+    typicalUse: "Larger sets (pencil + bottle combos, mini sets)",
+    variants: ["Hinge clamshell", "Tri fold clamshell", "Trapped blister"],
+  },
+  {
+    id: "gift-set-carton",
+    eyebrow: "Mono Carton",
+    title: "Gift / Set Carton",
+    description:
+      "Supports premium unboxing; ideal for festive/limited editions and export gift SKUs.",
+    image: Image5,
+    typicalUse:
+      "Shade sets (lip liners, jumbo crayons, eyeshadow sticks), combo kits (contour + highlight, liner + mascara)",
+    variants: ["Rigid box", "Folding Carton with Tray", "Slipcase + Inner Drawer"],
+  },
+  {
+    id: "full-body-shrink-sleeve",
+    eyebrow: "Full Body",
+    title: "Shrink sleeve",
+    description:
+      "Allows full-coverage graphics on curved bottles; also used for bundle packs.",
+    image: Image6,
+    typicalUse: "Mascara, liquid eyeliner vials, lip gloss/oil, liquid lipstick",
+    variants: [
+      "360-degree full-body sleeve",
+      "Registered Perforation",
+      "Tamper-Evident Neck Band Extension",
+    ],
+  },
+  {
+    id: "band-partial-shrink-sleeve",
+    eyebrow: "Band / Partial",
+    title: "Shrink Sleeve",
+    description:
+      "Mainly for tamper-evidence or promo messaging without changing the core label.",
+    image: Image7,
+    typicalUse: "Mascara, lip gloss/oil, liquid lipstick, concealer",
+    variants: ["Neck band only", "Shoulder Band", "Mid-body Promotional Band"],
+  },
+  {
+    id: "multi-pack-bundle-carton",
+    eyebrow: "Bundle Carton",
+    title: "Multi-Pack / Bundle Carton",
+    description:
+      "Used for value sets and promotions, helps push volume with minimal extra design work.",
+    image: Image8,
+    typicalUse: "Pencil duos/trios; mascara + liner; lip liner + lipstick",
+    variants: [
+      "Sleeve around multiple units",
+      "Partitioned Carton with Cavities",
+      "Window Multipack",
+    ],
+  },
+  {
+    id: "counter-display-unit-pos-tray",
+    eyebrow: "CDU / POS tray",
+    title: "Counter Display Unit (CDU) / POS tray",
+    description:
+      "Designed to sit on counters; often holds 6-24 pieces standing upright by shade.",
+    image: Image9,
+    typicalUse: "Any high-turn shade product (lip liners, pencils, gloss, mascara)",
+    variants: [
+      "Pre-glued Display Tray",
+      "Tiered Step Display",
+      "Knock-Down CDU Shipped Flat",
+    ],
+  },
+  {
+    id: "inner-trays-inserts",
+    eyebrow: "Mono Carton",
+    title: "Inner Trays / Inserts",
+    description:
+      "Stabilizes heavy or fragile components; improves premium feel and transit protection.",
+    image: Image10,
+    typicalUse: "Used inside cartons for pencils and bottles",
+    variants: [
+      "Die-cut Board Inserts",
+      "Thermoformed Plastic Trays",
+      "Pulp/Molded Fiber Trays",
     ],
   },
 ];
-
-const packagingSlides = Array.from({ length: 3 }).flatMap((_, groupIndex) =>
-  packagingSlideSets.map((slide) => ({
-    ...slide,
-    id: `${slide.eyebrow}-${groupIndex + 1}`,
-  }))
-);
 
 function Packaging() {
   const [activeSlide, setActiveSlide] = useState(0);
