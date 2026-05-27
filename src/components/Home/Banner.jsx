@@ -55,7 +55,7 @@ function Banner({
         <div className={`${className}-img`}>
           <img
             src={images[currentIndex]}
-            alt="Banner"
+            alt="Standard Pencils cosmetic manufacturing showcase"
             className={animate ? "active" : "inactive"}
           />
         </div>

@@ -251,7 +251,7 @@ function Navbar() {
         <div className="footer-bottom">
           <p>©All rights reserved</p>
           <div className="footer-social">
-            <a href="" target="_blank">
+            <a href="" target="_blank" rel="noopener noreferrer" aria-label="Visit us on Facebook">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -268,7 +268,7 @@ function Navbar() {
                 />
               </svg>
             </a>
-            <a href="" target="_blank">
+            <a href="" target="_blank" rel="noopener noreferrer" aria-label="Visit us on Instagram">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -282,7 +282,7 @@ function Navbar() {
                 />
               </svg>
             </a>
-            <a href="" target="_blank">
+            <a href="" target="_blank" rel="noopener noreferrer" aria-label="Visit us on X (Twitter)">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"

@@ -38,7 +38,7 @@ function Snapshots({
           <div className="home-snapshots-right-set-img image-zoom-frame">
             <img
               src={Image1}
-              alt="Snapshots Image"
+              alt="Quality cosmetic product snapshot from Standard Pencils manufacturing"
               className="image-zoom-target"
             />
             <Link to="/contact" className="secondary-button">
@@ -79,7 +79,7 @@ function Snapshots({
           <div className="home-snapshots-right-set-img image-zoom-frame">
             <img
               src={Image2}
-              alt="Snapshots Image"
+              alt="Cosmetic product quality inspection snapshot at Standard Pencils"
               className="image-zoom-target"
             />
           </div>

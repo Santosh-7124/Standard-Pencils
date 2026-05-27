@@ -21,7 +21,7 @@ function Packaging() {
           <div className="home-packaging-set-img image-zoom-frame">
             <img
               src={Image1}
-              alt="Packaging Image"
+              alt="Mono carton paperboard folding packaging for cosmetic pencils"
               className="image-zoom-target"
             />
           </div>

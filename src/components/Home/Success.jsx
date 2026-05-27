@@ -97,7 +97,7 @@ function Success({
     <section className="home-success">
       <div className="home-success-hero">
         <div className="home-success-image" aria-hidden="true">
-          <img src={SuccessImage} alt="" />
+          <img src={SuccessImage} alt="Cosmetic manufacturing facility process image" />
         </div>
         <div className="home-success-copy">
           <div className="home-success-heading">

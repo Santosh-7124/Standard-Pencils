@@ -20,7 +20,7 @@ function Choose() {
       <div className="home-choose-container">
         <article className="home-choose-set">
           <div className="home-choose-img">
-            <img src={Image1} alt="Image 1" />
+            <img src={Image1} alt="45 years of cosmetic pencil manufacturing expertise" />
           </div>
           <div className="home-choose-text">
             <h3>45+ Years of Manufacturing Expertise</h3>
@@ -32,7 +32,7 @@ function Choose() {
         </article>
         <article className="home-choose-set">
           <div className="home-choose-img">
-            <img src={Image2} alt="Image 2" />
+            <img src={Image2} alt="Trusted OEM partner for Indian and global cosmetic brands" />
           </div>
           <div className="home-choose-text">
             <h3>Trusted by Indian & Global Cosmetic Brands</h3>
@@ -44,7 +44,7 @@ function Choose() {
         </article>
         <article className="home-choose-set">
           <div className="home-choose-img">
-            <img src={Image3} alt="Image 3" />
+            <img src={Image3} alt="Pure OEM cosmetic manufacturing with no retail conflict" />
           </div>
           <div className="home-choose-text">
             <h3>
@@ -55,7 +55,7 @@ function Choose() {
         </article>
         <article className="home-choose-set">
           <div className="home-choose-img">
-            <img src={Image4} alt="Image 4" />
+            <img src={Image4} alt="Custom cosmetic formulation and packaging specialist" />
           </div>
           <div className="home-choose-text">
             <h3>Specialized in the Custom Formulation & packaging</h3>

@@ -124,7 +124,7 @@ function Gallery({
               <img
                 key={i}
                 src={item.src}
-                alt="Gallery"
+                alt="Standard Pencils cosmetic product manufacturing gallery image"
                 className="home-gallery-img"
                 onLoad={computeOffsets}
               />
