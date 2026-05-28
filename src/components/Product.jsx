@@ -26,7 +26,7 @@ function Product() {
       <Packaging />
       <Testimony />
       <Questions />
-      <Partner />
+      <Partner showCTA={false} />
     </>
   );
 }

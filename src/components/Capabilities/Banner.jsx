@@ -1,5 +1,4 @@
 import React from "react";
-import { Link } from "react-router-dom";
 import SharedBanner from "../Home/Banner";
 
 function Banner() {
@@ -14,16 +13,7 @@ function Banner() {
         </h1>
       }
       description="From custom formulation and packaging to compliance and scalable manufacturing, our capabilities are designed to help beauty brands develop, launch, and grow with confidence."
-      buttons={
-        <>
-          <Link to="/contact" className="secondary-button">
-            <p>Let’s Start a Project</p>
-          </Link>
-          <Link to="/capabilities" className="primary-button">
-            <p>Our Capabilities</p>
-          </Link>
-        </>
-      }
+      buttons={null}
     />
   );
 }

@@ -86,7 +86,7 @@ const products = [
     description: "Tinted or clear gel to set brow hairs.",
     technicalSpec: "Liquid Bottle",
     shadeRange: "3-5",
-    image: Image7,
+    image: Image9,
     imageAlt: "Liquid eyeliner dip product",
   },
   {

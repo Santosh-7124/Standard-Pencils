@@ -314,7 +314,18 @@ function Step1({ onNext, initialData = {} }) {
         />
         {errors.brand_name && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.brand_name}
           </span>
         )}
@@ -340,7 +351,18 @@ function Step1({ onNext, initialData = {} }) {
         />
         {errors.company_name && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.company_name}
           </span>
         )}
@@ -366,7 +388,18 @@ function Step1({ onNext, initialData = {} }) {
         />
         {errors.contact_person && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.contact_person}
           </span>
         )}
@@ -427,7 +460,18 @@ function Step1({ onNext, initialData = {} }) {
         />
         {errors.phone && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.phone}
           </span>
         )}
@@ -479,7 +523,18 @@ function Step1({ onNext, initialData = {} }) {
         </div>
         {errors.country && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.country}
           </span>
         )}
@@ -503,7 +558,18 @@ function Step1({ onNext, initialData = {} }) {
         />
         {errors.website_instagram && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.website_instagram}
           </span>
         )}
@@ -718,7 +784,18 @@ function Step3({ onNext, onPrev, initialData = {} }) {
         />
         {errors.project_type && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.project_type}
           </span>
         )}
@@ -746,7 +823,18 @@ function Step3({ onNext, onPrev, initialData = {} }) {
         />
         {errors.target_positioning && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.target_positioning}
           </span>
         )}
@@ -771,7 +859,18 @@ function Step3({ onNext, onPrev, initialData = {} }) {
         />
         {errors.num_shades ? (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.num_shades}
           </span>
         ) : (
@@ -804,7 +903,18 @@ function Step3({ onNext, onPrev, initialData = {} }) {
         />
         {errors.formulation_type && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.formulation_type}
           </span>
         )}
@@ -977,6 +1087,9 @@ function Step5({ onNext, onPrev, initialData = {} }) {
   const [pencilFormat, setPencilFormat] = useState(
     initialData.pencilFormat || "",
   );
+  const [customPencilFormat, setCustomPencilFormat] = useState(
+    initialData.customPencilFormat || "",
+  );
   const [outerPackaging, setOuterPackaging] = useState(
     initialData.outerPackaging || "",
   );
@@ -984,15 +1097,11 @@ function Step5({ onNext, onPrev, initialData = {} }) {
     initialData.customOuterPackaging || "",
   );
   const [printing, setPrinting] = useState(initialData.printing || "");
-  const [fileName, setFileName] = useState(initialData.fileName || "");
+  const [referenceLink, setReferenceLink] = useState(
+    initialData.referenceLink || "",
+  );
 
   const [errors, setErrors] = useState({});
-
-  const handleFileChange = (e) => {
-    if (e.target.files && e.target.files[0]) {
-      setFileName(e.target.files[0].name);
-    }
-  };
 
   const clearError = (field) => {
     if (errors[field]) {
@@ -1006,6 +1115,11 @@ function Step5({ onNext, onPrev, initialData = {} }) {
 
     if (!pencilFormat) {
       newErrors.pencil_format = "Required";
+    } else if (
+      pencilFormat === "Custom - Please specify in comments" &&
+      !customPencilFormat.trim()
+    ) {
+      newErrors.custom_pencil_format = "Required";
     }
     if (!outerPackaging) {
       newErrors.outer_packaging = "Required";
@@ -1026,10 +1140,11 @@ function Step5({ onNext, onPrev, initialData = {} }) {
 
     onNext({
       pencilFormat,
+      customPencilFormat,
       outerPackaging,
       customOuterPackaging,
       printing,
-      fileName,
+      referenceLink,
     });
   };
 
@@ -1092,7 +1207,18 @@ function Step5({ onNext, onPrev, initialData = {} }) {
         </div>
         {errors.pencil_format ? (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.pencil_format}
           </span>
         ) : (
@@ -1101,6 +1227,34 @@ function Step5({ onNext, onPrev, initialData = {} }) {
           </p>
         )}
       </label>
+
+      {pencilFormat === "Custom - Please specify in comments" && (
+        <label
+          className={`contact-form-field${errors.custom_pencil_format ? " is-invalid" : ""}`}
+          style={{ marginTop: "1rem" }}
+        >
+          <span>
+            Custom Pencil Format Specification<b>*</b>
+          </span>
+          <input
+            type="text"
+            name="custom_pencil_format"
+            placeholder="Describe your custom pencil format requirements"
+            value={customPencilFormat}
+            onChange={(e) => {
+              setCustomPencilFormat(e.target.value);
+              clearError("custom_pencil_format");
+            }}
+            maxLength="200"
+          />
+          {errors.custom_pencil_format && (
+            <span className="cfp-error-message">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              {errors.custom_pencil_format}
+            </span>
+          )}
+        </label>
+      )}
 
       {/* Outer Packaging Type */}
       <label
@@ -1171,7 +1325,18 @@ function Step5({ onNext, onPrev, initialData = {} }) {
         </div>
         {errors.outer_packaging && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.outer_packaging}
           </span>
         )}
@@ -1268,58 +1433,36 @@ function Step5({ onNext, onPrev, initialData = {} }) {
         </div>
         {errors.printing && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.printing}
           </span>
         )}
       </label>
 
-      {/* Upload Reference Images */}
-      <div className="contact-form-field">
-        <span>Upload Reference Images (Optional)</span>
-        <label className="cfp-file-upload-zone">
-          <input
-            type="file"
-            name="reference_images"
-            accept=".jpg,.jpeg,.png,.pdf"
-            onChange={handleFileChange}
-            style={{ display: "none" }}
-          />
-          <div className="cfp-file-upload-content">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="28"
-              height="28"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="#8C8C8C"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" />
-            </svg>
-            {fileName ? (
-              <p
-                className="cfp-file-upload-text"
-                style={{ color: "#f05f30", fontWeight: "600" }}
-              >
-                Selected: {fileName}
-              </p>
-            ) : (
-              <>
-                <p className="cfp-file-upload-text">
-                  Click to upload packaging references, competitor products, or
-                  design files
-                </p>
-                <p className="cfp-file-upload-subtext">
-                  (JPG, PNG, PDF - Max 5MB each)
-                </p>
-              </>
-            )}
-          </div>
-        </label>
-      </div>
+      {/* Reference Images Link */}
+      <label className="contact-form-field">
+        <span>Reference Images Link (Optional)</span>
+        <input
+          type="url"
+          name="reference_link"
+          placeholder="Paste Google Drive link"
+          value={referenceLink}
+          onChange={(e) => setReferenceLink(e.target.value)}
+          maxLength="500"
+          autoComplete="url"
+        />
+      </label>
 
       <div className="contact-form-nav">
         <button
@@ -1541,12 +1684,24 @@ function Step6({ onNext, onPrev, initialData = {} }) {
         />
         {errors.order_quantity ? (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.order_quantity}
           </span>
         ) : (
           <p className="cfp-field-hint">
-            Minimum order quantity typically ranges from 1,000 to 5,000 pieces per SKU
+            Minimum order quantity typically ranges from 1,000 to 5,000 pieces
+            per SKU
           </p>
         )}
       </div>
@@ -1569,7 +1724,18 @@ function Step6({ onNext, onPrev, initialData = {} }) {
         />
         {errors.order_value ? (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.order_value}
           </span>
         ) : (
@@ -1657,7 +1823,18 @@ function Step6({ onNext, onPrev, initialData = {} }) {
         </div>
         {errors.launch_date && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.launch_date}
           </span>
         )}
@@ -1697,7 +1874,18 @@ function Step6({ onNext, onPrev, initialData = {} }) {
         </div>
         {errors.needs_samples && (
           <span className="cfp-error-message">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
             {errors.needs_samples}
           </span>
         )}
@@ -1825,11 +2013,15 @@ function Step7({ formData, onPrev, onEdit }) {
 
   // Packaging
   const packagingVal = formData.pencilFormat
-    ? `${formData.pencilFormat} Pencil, ${
+    ? `${
+        formData.pencilFormat === "Custom - Please specify in comments"
+          ? `Custom: ${formData.customPencilFormat || ""}`
+          : formData.pencilFormat
+      } Pencil, ${
         formData.outerPackaging === "Custom - Please specify in comments"
           ? `Custom: ${formData.customOuterPackaging || ""}`
           : formData.outerPackaging || ""
-      }, ${formData.printing || ""}${formData.fileName ? ` (File: ${formData.fileName})` : ""}`
+      }, ${formData.printing || ""}${formData.referenceLink ? ` (Link: ${formData.referenceLink})` : ""}`
     : "";
 
   // Order Details
@@ -2138,10 +2330,7 @@ function Step7({ formData, onPrev, onEdit }) {
           </svg>
           <span>Previous</span>
         </button>
-        <button
-          type="submit"
-          className="contact-form-button"
-        >
+        <button type="submit" className="contact-form-button">
           <span>Submit</span>
         </button>
       </div>

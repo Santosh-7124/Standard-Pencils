@@ -38,7 +38,7 @@ function AboutUs() {
       />
       <Manufacturing />
       <Testimony />
-      <Partner />
+      <Partner showCTA={false} />
     </>
   );
 }

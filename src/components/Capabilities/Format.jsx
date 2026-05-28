@@ -45,7 +45,7 @@ function Format() {
           <div className="format-track">
             {formats.map((format) => (
               <article key={format.title} className="format-card">
-                <div className="format-card-image-wrap image-zoom-frame">
+                <div className="format-card-image-wrap image-zoom-frame format-card-image-bg">
                   <img
                     src={format.image}
                     alt={format.title}

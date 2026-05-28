@@ -38,7 +38,7 @@ function CapabilitiesPage() {
       <Manufacturing />
       <Testimony />
       <Questions />
-      <Partner />
+      <Partner showCTA={false} />
     </>
   );
 }

@@ -440,17 +440,19 @@ html {
 .format-track {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 24px;
+  gap: 20px;
 }
 
 .format-card {
-  background: #f7f7f7;
   border: 1px solid #ececec;
   border-radius: 24px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
 }
+/* .image-zoom-frame img {
+    
+} */
 
 .format-card-image-wrap {
   width: 100%;
@@ -459,15 +461,19 @@ html {
   background: #fff;
 }
 
+.format-card-image-bg {
+  background: #cacaca33;
+}
+
 .format-card-image {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 
 .format-card-body {
-  padding: 28px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -489,9 +495,9 @@ html {
 .format-card-detail span,
 .format-card-material span {
   display: block;
-  color: var(--color-black-300, #4b4b4b);
+  color: var(--color-black-300, #6e6e6e);
   font-family: var(--font-family-body, Inter);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   margin-bottom: 8px;
 }
@@ -719,15 +725,15 @@ html {
 
 .questions-eyebrow {
   color: #9a9a9a;
-  font-family: var(--font-family-title, "IBM Plex Sans");
   font-size: clamp(32px, 4vw, 42px);
   font-weight: 700;
   line-height: 1.18;
+  font-family: "Inter";
 }
 
 .questions-title {
   color: #111;
-  font-family: var(--font-family-title, "IBM Plex Sans");
+  font-family: "Inter";
   font-size: clamp(32px, 4vw, 42px);
   font-weight: 700;
   line-height: 1.05;
@@ -2111,7 +2117,6 @@ html {
   font-style: normal;
   font-weight: 400;
   line-height: normal;
-  letter-spacing: -1.2px;
 }
 
 .home-para-container h2 span {
@@ -3055,7 +3060,7 @@ html {
   align-items: flex-start;
   justify-content: flex-start;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 4px;
 }
 
 .home-packaging-set-text-spans span {
@@ -3531,7 +3536,6 @@ html {
   font-style: normal;
   font-weight: 500;
   line-height: normal;
-  letter-spacing: -1.2px;
 }
 
 .home-manufacturing-text p {
@@ -4271,14 +4275,6 @@ footer {
     gap: 32px;
   }
 
-  .questions-eyebrow {
-    font-size: 36px;
-  }
-
-  .questions-title {
-    font-size: 38px;
-  }
-
   .questions-copy {
     font-size: 16px;
     line-height: 1.5;
@@ -4740,13 +4736,22 @@ footer {
   }
 
   .product-categories-pills {
-    gap: 8px;
+    gap: 10px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .product-categories-pills::-webkit-scrollbar {
+    display: none;
   }
 
   .product-categories-pill {
     height: 40px;
     padding: 0 18px;
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .product-category-row {
@@ -4784,7 +4789,6 @@ footer {
   }
 
   .product-category-spec-row {
-    grid-template-columns: 1fr;
     gap: 8px;
     padding: 14px 0;
     justify-items: flex-start;
@@ -4796,9 +4800,7 @@ footer {
   }
 
   .product-category-button {
-    min-width: 210px;
     width: 100%;
-    max-width: 240px;
   }
 
   .home-capabilities {
@@ -4967,12 +4969,21 @@ footer {
   }
 
   .home-fda-set {
+    border: 1px solid var(--color-grey-900, #343434);
+    background: rgba(65, 65, 65, 0.1);
+    cursor: pointer;
+  }
+
+  .home-fda-set:hover {
     border: 1px solid var(--color-Orange-Primary, #f05f30);
     background: rgba(240, 95, 48, 0.1);
-    cursor: default;
   }
 
   .home-fda-set span {
+    color: rgba(65, 65, 65, 0.3);
+  }
+
+  .home-fda-set:hover span {
     color: rgba(240, 95, 48, 0.5);
   }
 
@@ -5005,6 +5016,7 @@ footer {
     font-style: normal;
     font-weight: 400;
     line-height: normal;
+    max-width: 100%;
   }
 
   .home-snapshots {
