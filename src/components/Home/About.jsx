@@ -52,22 +52,29 @@ function About() {
     <section className="home-about" ref={sectionRef}>
       <div className="home-about-left">
         <h2 className="home-about-set">
-          <span>{years}+</span>Years of <br />
-          experience
+          <span className="home-about-number">{years}+</span>
+          <span className="home-about-subtext">
+            Years of <br className="desktop" /> experience
+          </span>
         </h2>
         <h2 className="home-about-set">
-          <span>{countries}+</span>Countries Global <br />
-          Presence
+          <span className="home-about-number">{countries}+</span>
+          <span className="home-about-subtext">
+            Countries Global <br className="desktop" /> Presence
+          </span>
         </h2>
         <h2 className="home-about-set">
-          <span>{brands}+</span>Trusted <br /> Brands
+          <span className="home-about-number">{brands}+</span>
+          <span className="home-about-subtext">
+            Trusted <br className="desktop" /> Brands
+          </span>
         </h2>
       </div>
 
       <div className="home-about-right">
         <p className="home-about-para">
-          Trusted Across Industries. Proven at Scale.<br/>
-          With decades of experience and global brand<br/> partnerships, we support pharma, export markets, <br/>
+          Trusted Across Industries. Proven at Scale.<br className="desktop" />
+          With decades of experience and global brand<br className="desktop" /> partnerships, we support pharma, export markets, <br className="desktop" />
           MSMEs, and private label D2C brands with consistent, reliable manufacturing.{" "}
         </p>
 

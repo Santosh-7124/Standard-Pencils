@@ -7,8 +7,7 @@ function Banner() {
       className="banner-product"
       title={
         <h1>
-          A Legacy of Pure OEM Cosmetic
-          <br />
+          A Legacy of Pure OEM Cosmetic <br className="desktop" />
           Pencil Manufacturing
           <br />
           <span>Since 1984</span>

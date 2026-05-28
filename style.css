@@ -401,36 +401,7 @@ html {
   gap: 48px;
 }
 
-.format-header {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  max-width: 680px;
-}
 
-.format-eyebrow {
-  color: #7b7b7b;
-  font-family: var(--font-family-title, "IBM Plex Sans");
-  font-size: clamp(34px, 5vw, 48px);
-  font-weight: 700;
-  line-height: 110%;
-}
-
-.format-title {
-  color: var(--color-black-Primary, #111);
-  font-family: var(--font-family-title, "IBM Plex Sans");
-  font-size: clamp(34px, 5vw, 48px);
-  font-weight: 700;
-  line-height: 110%;
-}
-
-.format-copy {
-  color: var(--color-black-300, #4b4b4b);
-  font-family: var(--font-family-body, Inter);
-  font-size: 18px;
-  line-height: 1.8;
-  max-width: 540px;
-}
 
 .format-slider {
   width: 100%;
@@ -2165,7 +2136,7 @@ html {
   line-height: normal;
 }
 
-.home-about-set span {
+.home-about-set .home-about-number {
   color: var(--color-White-white, #fff);
   font-family: var(--font-family-title, "IBM Plex Sans");
   font-size: 48px;
@@ -2782,7 +2753,7 @@ html {
   background: #e7e7e7;
   color: #767676;
   font-family: var(--font-family-body, Inter);
-  font-size: 11px;
+  font-size: 14px;
   font-style: normal;
   font-weight: 500;
   line-height: 1;
@@ -4076,12 +4047,9 @@ footer {
     max-width: 100%;
   }
 
+  .printing-heading,
   .printing-eyebrow {
-    font-size: 28px;
-  }
-
-  .printing-heading {
-    font-size: 38px;
+    font-size: 32px;
   }
 
   .printing-slider {
@@ -4216,12 +4184,9 @@ footer {
     gap: 40px;
   }
 
-  .formulations-eyebrow {
-    font-size: 36px;
-  }
-
+  .formulations-eyebrow,
   .formulations-title {
-    font-size: 42px;
+    font-size: 32px;
   }
 
   .formulations-copy {
@@ -4234,7 +4199,6 @@ footer {
   }
 
   .formulations-group-header {
-    grid-template-columns: 1fr;
     gap: 12px;
   }
 

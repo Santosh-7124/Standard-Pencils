@@ -30,7 +30,7 @@ function Partner() {
       <div className="home-capabilities-container">
         <div className="home-capabilities-container-text">
           <h2>
-            Looking for a Reliable Cosmetic <br /> Manufacturing Partner?
+            Looking for a Reliable Cosmetic <br className="desktop" /> Manufacturing Partner?
           </h2>
           <p>
             From formulation to final output, we ensure your products are developed<br className="desktop" />

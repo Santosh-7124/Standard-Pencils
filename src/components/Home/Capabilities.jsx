@@ -21,7 +21,7 @@ function Capabilities() {
       <div className="home-capabilities-container">
         <div className="home-capabilities-container-text">
           <h2>
-            Colour that stays. <br /> Texture that speaks. <br /> Formulas that
+            Colour that stays. <br className="desktop" /> Texture that speaks. <br className="desktop" /> Formulas that
             feel like yours.
           </h2>
           <p>
