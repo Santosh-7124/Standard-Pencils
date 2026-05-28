@@ -22,15 +22,13 @@ import Image19 from "../../assets/Products/Image19.png";
 import Image20 from "../../assets/Products/Image20.png";
 import Image21 from "../../assets/Products/Image21.png";
 
-const ALL_CATEGORY = "All";
-const categoryPills = [ALL_CATEGORY, "Eyes", "Lips", "Face", "Nails", "Hair"];
+const categoryPills = ["Eyes", "Lips", "Face", "Nails", "Hair"];
 
 const products = [
   {
     category: "Eyes",
     title: "Classic Kohl / Kajal",
-    description:
-      "Traditional soft-core eyeliner. Smudgeable, blendable.",
+    description: "Traditional soft-core eyeliner. Smudgeable, blendable.",
     technicalSpec: "Slim Pencil",
     shadeRange: "1-3",
     image: Image1,
@@ -39,7 +37,7 @@ const products = [
   {
     category: "Eyes",
     title: "Gel Eyeliner",
-    description:"Waterproof gel-based eyeliner. Airtight, long-wear.",
+    description: "Waterproof gel-based eyeliner. Airtight, long-wear.",
     technicalSpec: "Slim Pencil",
     shadeRange: "10-20",
     image: Image2,
@@ -57,19 +55,17 @@ const products = [
   },
   {
     category: "Eyes",
-    title: "Classic Mascara (Voluminizing)",
-    description:
-      "Thick bristle brush, creamy formula for volume.",
+    title: "Mascara (Voluminizing)",
+    description: "Thick bristle brush, creamy formula for volume.",
     technicalSpec: "Liquid Bottle",
     shadeRange: "1-2",
     image: Image4,
-    imageAlt: "Classic Mascara (Voluminizing) bottle",
+    imageAlt: "Mascara (Voluminizing) bottle",
   },
   {
     category: "Eyes",
     title: "Mascara (Lengthening)",
-    description:
-      "Fiber-rich formula, silicone comb for separation.",
+    description: "Fiber-rich formula, silicone comb for separation.",
     technicalSpec: "Liquid Bottle",
     shadeRange: "1-2",
     image: Image5,
@@ -78,8 +74,7 @@ const products = [
   {
     category: "Eyes",
     title: "Liquid Eyeliner (Dip)",
-    description:
-      "Ink-well pot with felt/brush tip. High precision.",
+    description: "Ink-well pot with felt/brush tip. High precision.",
     technicalSpec: "Liquid Vial",
     shadeRange: "4-6",
     image: Image6,
@@ -88,8 +83,7 @@ const products = [
   {
     category: "Eyes",
     title: "Brow Gel/Mascara",
-    description:
-      "Tinted or clear gel to set brow hairs.",
+    description: "Tinted or clear gel to set brow hairs.",
     technicalSpec: "Liquid Bottle",
     shadeRange: "3-5",
     image: Image7,
@@ -98,8 +92,7 @@ const products = [
   {
     category: "Eyes",
     title: "Jumbo Eyeshadow Stick",
-    description:
-      "Creamy, highly pigmented eyeshadow crayon.",
+    description: "Creamy, highly pigmented eyeshadow crayon.",
     technicalSpec: "Jumbo Pencil",
     shadeRange: "15-25",
     image: Image8,
@@ -108,8 +101,7 @@ const products = [
   {
     category: "Lips",
     title: "Precision Lip Liner",
-    description:
-      "Slim, firm formula for definition. Anti-feathering.",
+    description: "Slim, firm formula for definition. Anti-feathering.",
     technicalSpec: "Slim Pencil",
     shadeRange: "15-30",
     image: Image10,
@@ -118,8 +110,7 @@ const products = [
   {
     category: "Lips",
     title: "Liquid Lipstick",
-    description:
-      "Matte liquid formula. Long-wear, drying.",
+    description: "Matte liquid formula. Long-wear, drying.",
     technicalSpec: "Liquid bottle",
     shadeRange: "20+",
     image: Image11,
@@ -128,8 +119,7 @@ const products = [
   {
     category: "Lips",
     title: "Lip Gloss/Oil",
-    description:
-      "High shine, non-sticky. Vitamin E enriched.",
+    description: "High shine, non-sticky. Vitamin E enriched.",
     technicalSpec: "Liquid Bottle",
     shadeRange: "10-15",
     image: Image12,
@@ -138,8 +128,7 @@ const products = [
   {
     category: "Lips",
     title: "Matte Lip Crayon",
-    description:
-      "Jumbo lipstick-like pencil. Full coverage matte.",
+    description: "Jumbo lipstick-like pencil. Full coverage matte.",
     technicalSpec: "Jumbo Pencil",
     shadeRange: "12-20",
     image: Image13,
@@ -148,8 +137,7 @@ const products = [
   {
     category: "Lips",
     title: "Lip Primer/ Eraser",
-    description:
-      "Clear/Translucent wax base. Extends wear.",
+    description: "Clear/Translucent wax base. Extends wear.",
     technicalSpec: "Slim Pencil",
     shadeRange: "1",
     image: Image14,
@@ -158,8 +146,7 @@ const products = [
   {
     category: "Face",
     title: "Liquid Concealer",
-    description:
-      "High coverage liquid. Large doe-foot applicator.",
+    description: "High coverage liquid. Large doe-foot applicator.",
     technicalSpec: "Liquid Bottle",
     shadeRange: "10-15",
     image: Image15,
@@ -168,8 +155,7 @@ const products = [
   {
     category: "Face",
     title: "Contour Stick",
-    description:
-      "Cream-to-powder sculpting. Blendable dark tones.",
+    description: "Cream-to-powder sculpting. Blendable dark tones.",
     technicalSpec: "Jumbo Pencil",
     shadeRange: "3-4",
     image: Image16,
@@ -178,8 +164,7 @@ const products = [
   {
     category: "Face",
     title: "Liquid Highlighter",
-    description:
-      "Fluid strobe cream. Dropper or wand applicator.",
+    description: "Fluid strobe cream. Dropper or wand applicator.",
     technicalSpec: "Liquid Vial",
     shadeRange: "3-5",
     image: Image17,
@@ -188,8 +173,7 @@ const products = [
   {
     category: "Face",
     title: "Color Corrector",
-    description:
-      "Targeted correction tones. Creamy blendable.",
+    description: "Targeted correction tones. Creamy blendable.",
     technicalSpec: "Medium Pencil",
     shadeRange: "3-5",
     image: Image18,
@@ -198,19 +182,17 @@ const products = [
   {
     category: "Face",
     title: "Spot Concealer",
-    description:
-      "Creamy, high-coverage stick for blemishes.",
+    description: "Creamy, high-coverage stick for blemishes.",
     technicalSpec: "Medium Pencil",
     shadeRange: "6-10",
     image: Image19,
     imageAlt: "Spot concealer product",
   },
-  
+
   {
     category: "Nails",
     title: "Nail Whitener",
-    description:
-      "Hard, chalky white core for under-nail tips.",
+    description: "Hard, chalky white core for under-nail tips.",
     technicalSpec: "Slim Pencil",
     shadeRange: "1",
     image: Image20,
@@ -219,25 +201,19 @@ const products = [
   {
     category: "Hair",
     title: "Root Touch-Up Stick",
-    description:
-      "Waxy, pigmented formula to cover gray roots.",
+    description: "Waxy, pigmented formula to cover gray roots.",
     technicalSpec: "Jumbo Pencil",
     shadeRange: "4",
     image: Image21,
     imageAlt: "Root touch up stick product",
   },
-  
-  
 ];
 
 function Categories() {
   const [activeCategory, setActiveCategory] = useState(categoryPills[0]);
 
   const filteredProducts = useMemo(
-    () =>
-      activeCategory === ALL_CATEGORY
-        ? products
-        : products.filter((product) => product.category === activeCategory),
+    () => products.filter((product) => product.category === activeCategory),
     [activeCategory],
   );
 

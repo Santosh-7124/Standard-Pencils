@@ -10,16 +10,12 @@ const formulationSections = [
         icon: "leaf",
         description:
           'High level of plant-derived oils, waxes, butters, and pigments. Reduced use of synthetic ingredients; focus on "gentler" systems.',
-        useCase:
-          "Brands with nature, Ayurveda, wellness, organic or vegan positioning. Ideal for EU/US clean-beauty private label lines.",
       },
       {
         title: "Sensitive Skin Friendly",
         icon: "plus",
         description:
           "Built to minimize irritation: simplified ingredient lists, low fragrance, ophthalmologist / dermatologist tested where needed.",
-        useCase:
-          "Eye products (kajal, waterline, brow) and base/face sticks where irritation risk is a concern. Especially pharmacy and doctor-backed brands.",
       },
     ],
   },
@@ -32,24 +28,21 @@ const formulationSections = [
         icon: "plus",
         description:
           "Built to minimize irritation: simplified ingredient lists, low fragrance, ophthalmologist / dermatologist tested where needed.",
-        useCase:
-          "Eye products (kajal, waterline, brow) and base/face sticks where irritation risk is a concern. Especially pharmacy and doctor-backed brands.",
+
       },
       {
         title: "Clean / Botanical Base",
         icon: "leaf",
         description:
           'High level of plant-derived oils, waxes, butters, and pigments. Reduced use of synthetic ingredients; focus on "gentler" systems.',
-        useCase:
-          "Brands with nature, Ayurveda, wellness, organic or vegan positioning. Ideal for EU/US clean-beauty private label lines.",
+
       },
       {
         title: "Sensitive Skin Friendly",
         icon: "plus",
         description:
           "Built to minimize irritation: simplified ingredient lists, low fragrance, ophthalmologist / dermatologist tested where needed.",
-        useCase:
-          "Eye products (kajal, waterline, brow) and base/face sticks where irritation risk is a concern. Especially pharmacy and doctor-backed brands.",
+
       },
     ],
   },
@@ -62,32 +55,28 @@ const formulationSections = [
         icon: "plus",
         description:
           "Built to minimize irritation: simplified ingredient lists, low fragrance, ophthalmologist / dermatologist tested where needed.",
-        useCase:
-          "Eye products (kajal, waterline, brow) and base/face sticks where irritation risk is a concern. Especially pharmacy and doctor-backed brands.",
+
       },
       {
         title: "Clean / Botanical Base",
         icon: "leaf",
         description:
           'High level of plant-derived oils, waxes, butters, and pigments. Reduced use of synthetic ingredients; focus on "gentler" systems.',
-        useCase:
-          "Brands with nature, Ayurveda, wellness, organic or vegan positioning. Ideal for EU/US clean-beauty private label lines.",
+
       },
       {
         title: "Clean / Botanical Base",
         icon: "leaf",
         description:
           'High level of plant-derived oils, waxes, butters, and pigments. Reduced use of synthetic ingredients; focus on "gentler" systems.',
-        useCase:
-          "Brands with nature, Ayurveda, wellness, organic or vegan positioning. Ideal for EU/US clean-beauty private label lines.",
+
       },
       {
         title: "Sensitive Skin Friendly",
         icon: "plus",
         description:
           "Built to minimize irritation: simplified ingredient lists, low fragrance, ophthalmologist / dermatologist tested where needed.",
-        useCase:
-          "Eye products (kajal, waterline, brow) and base/face sticks where irritation risk is a concern. Especially pharmacy and doctor-backed brands.",
+
       },
     ],
   },
@@ -183,12 +172,6 @@ function Formulations() {
                       <p>{item.description}</p>
                     </div>
 
-                    <div className="formulations-card-divider" />
-
-                    <div className="formulations-card-bottom">
-                      <span>When To Propose To Clients</span>
-                      <p>{item.useCase}</p>
-                    </div>
                   </article>
                 ))}
               </div>

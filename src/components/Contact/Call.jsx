@@ -22,7 +22,7 @@ function Call() {
             />
           </svg>
           <p>Call us at</p>
-          <a href="tel:+9128938938938">+91 28938938938</a>
+          <a href="tel:+4422501074">4422501074</a>
         </div>
 
         <div className="contact-call-item">
@@ -48,7 +48,7 @@ function Call() {
             />
           </svg>
           <p>Email us</p>
-          <a href="mailto:info@stdpencil.com">info@stdpencil.com</a>
+          <a href="mailto:info@standardpencil.com">info@standardpencil.com</a>
         </div>
 
         <div className="contact-call-item">
@@ -66,10 +66,22 @@ function Call() {
               strokeWidth="1.8"
               strokeLinejoin="round"
             />
-            <circle cx="12" cy="10.5" r="2.25" stroke="currentColor" strokeWidth="1.8" />
+            <circle
+              cx="12"
+              cy="10.5"
+              r="2.25"
+              stroke="currentColor"
+              strokeWidth="1.8"
+            />
           </svg>
           <p>Reach us at</p>
-          <span>Bengaluru</span>
+          <a
+            href="https://www.google.com/maps/place/Standard+Pencils+Private+Limited/@13.014219,80.2110811,1137m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a526778ffffffff:0xee28db375483e011!8m2!3d13.014219!4d80.2110811!16s%2Fg%2F1tdvy9z5?hl=en-IN&entry=ttu"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chennai, Tamil Nadu
+          </a>
         </div>
 
         <div className="contact-call-item">
@@ -120,7 +132,13 @@ function Call() {
                   stroke="currentColor"
                   strokeWidth="1.8"
                 />
-                <circle cx="12" cy="12" r="3.5" stroke="currentColor" strokeWidth="1.8" />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="3.5"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                />
                 <circle cx="17.2" cy="6.8" r="1" fill="currentColor" />
               </svg>
             </a>
