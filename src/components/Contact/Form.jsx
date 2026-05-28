@@ -1054,23 +1054,23 @@ function Step5({ onNext, onPrev, initialData = {} }) {
             <option value="" disabled>
               Select Format
             </option>
-            <option value="Wooden Pencil - Standard 3.5 / 4.0mm core">
-              Wooden Pencil - Standard 3.5 / 4.0mm core
+            <option value="Slim Round - 170mm x 7.5mm (3.5-4.5g)">
+              Slim Round - 170mm x 7.5mm (3.5-4.5g)
             </option>
-            <option value="Wooden Pencil - Jumbo 5.0 / 6.0mm core">
-              Wooden Pencil - Jumbo 5.0 / 6.0mm core
+            <option value="Medium Round - 145mm x 8.5mm (5.0-6.0g)">
+              Medium Round - 145mm x 8.5mm (5.0-6.0g)
             </option>
-            <option value="Wooden Pencil - XL/Super Jumbo 8.0 / 9.5mm core">
-              Wooden Pencil - XL/Super Jumbo 8.0 / 9.5mm core
+            <option value="Jumbo/Chubby - 85mm x 11.0mm (8.5-9.2g)">
+              Jumbo/Chubby - 85mm x 11.0mm (8.5-9.2g)
             </option>
-            <option value="Mechanical Twist-Up Pencil - Retractable">
-              Mechanical Twist-Up Pencil - Retractable
+            <option value="Liquid Bottle - Mascara/Gloss">
+              Liquid Bottle - Mascara/Gloss
             </option>
-            <option value="Mechanical Propel/Repel Pencil">
-              Mechanical Propel/Repel Pencil
+            <option value="Liquid Vial - Eyeliner/Highlighter">
+              Liquid Vial - Eyeliner/Highlighter
             </option>
-            <option value="Chunky Stick / Bullet Stick">
-              Chunky Stick / Bullet Stick
+            <option value="Custom - Please specify in comments">
+              Custom - Please specify in comments
             </option>
           </select>
           <svg
