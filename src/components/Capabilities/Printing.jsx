@@ -14,14 +14,19 @@ const cards = [
   {
     title: "Silk Screen/Screen Printing",
     description:
-      "Ideal for premium eye, lip, face and gift sets we decorate logos, brand names, borders, icons, seals, shade bands, and limited-edition elements with flawless precision.",
-    tags: ["Cartons", "Pencil Barrels", "Mascara", "Lip/Gloss Bottles"],
+      "Direct decoration on round or slightly curved plastic components. We decorateSolid logos, product names, fill volumes, simple vector graphics, opaque shade bars",
+    tags: [
+      "Mascara Tubes",
+      "Lip Gloss",
+      "Liquid Eyeliner Vials",
+      "Pencil Barrels ",
+    ],
     image: Image2,
   },
   {
     title: "Laser Batch Coding/Laser Marking",
     description:
-      "Ideal for premium eye, lip, face and gift sets we decorate logos, brand names, borders, icons, seals, shade bands, and limited-edition elements with flawless precision.",
+      "Batch no., MFG/EXP, lot codes, regulatory marks across all SKUs. Permanent alphanumeric codes, simple logos, 2D codes",
     tags: ["Cartons", "Pencil Barrels", "Mascara", "Lip/Gloss Bottles"],
     image: Image3,
   },
